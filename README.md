@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/mnit-jaipur-resume-template?ref=github)
 
-![MNIT Jaipur Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a20973-eb3f-7782-94e5-2f7b8c33d005/1796185402801.webp)
+![MNIT Jaipur Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a20973-eb3f-7782-94e5-2f7b8c33d005/1796185402801.webp)
 
 [Download the sample PDF](mnit-jaipur-resume-template.pdf)
 
